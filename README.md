@@ -83,6 +83,13 @@
 - [ ] AI System
 - [ ] AI Agentic
 - [ ] AI Agents Team (open claw)
+- [x] [FinCode Model-Breaking LLMs Benchmark](https://github.com/lorduakiti/uakiti_nascimento_fincode)
+- [x] [TOTVS Fluig Spec Developer](https://github.com/lorduakiti/fluig-spec)
+- [ ] [TOTVS Fluig Review Spec Developer](https://github.com/lorduakiti/fluig-spec-review)
+- [ ] [TOTVS Protheus Spec Developer](https://github.com/lorduakiti/protheus-spec)
+- [ ] [TOTVS RM Spec Developer](https://github.com/lorduakiti/rm-spec)
+- [ ] [TOTVS Datasul Spec Developer](https://github.com/lorduakiti/datasul-spec)
+- [ ] [TOTVS ADVPL Spec Developer](https://github.com/lorduakiti/advpl-spec)
 - [x] [AI Vibe Coding](https://github.com/lorduakiti/horamundial.com.br)
 - [x] [WebScraping](https://github.com/lorduakiti/webscraping-to-wordcloud)
 - [ ] Data Visualization (DataViz)
