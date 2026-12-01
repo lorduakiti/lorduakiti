@@ -80,6 +80,7 @@
 ### My projects 🥋  
 [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=lorduakiti&repo=FOOOXYS)](https://github.com/anuraghazra/github-readme-stats)
 
+- [ ] [FOOOXYS - Robot Cognitive Arquitecture](https://github.com/lorduakiti/FOOOXYS)
 - [ ] AI System
 - [ ] AI Agentic
 - [ ] AI Agents Team (open claw)
@@ -117,6 +118,8 @@
 - [ ] Recommendation System
 - [ ] Financial Credit Analysis
 - [ ] Spectral Computer Vision Analysis
+- [x] [Fluig Hack - TOTVS Fluig Snap Codes](https://github.com/lorduakiti/fluig-hack)
+- [x] [Mints.js - TOTVS Fluig Javascript Lib](https://github.com/lorduakiti/mints.js)
 
 
 ### Technologies and Tools 🚀
