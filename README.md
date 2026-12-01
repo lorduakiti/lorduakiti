@@ -28,7 +28,7 @@
 * 🎓 MBA in Project Management - UniCESP
 
 ## About me :wave: 
-* 🔭 I’m currently working on Big Data and BI 
+* 🔭 I’m currently working on AI, Big Data and BI 
 * 🌱 I’m currently learning Data Scientist, Python and Data Apps 
 * 👯 I’m looking to collaborate on data projects 
 
